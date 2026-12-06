@@ -8,4 +8,4 @@ jobs:
   git-check:
     permissions:
       contents: read
-    uses: mestriga-org/public-workflows/.github/workflows/git-check.yml@main
+    uses: mestriga-org/public-workflows/.github/workflows/git-check.yml@fc7c63bd342f4d0638902876a3a0cf23c02405c3 # main
